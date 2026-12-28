@@ -1,36 +1,42 @@
-
 <p align="center">
-<img src="https://user-images.githubusercontent.com/29432367/227019462-0d8dea8b-b68f-4b0a-832f-9dbf7d4970a2.png">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fair-Squares/prototype-noir/0e048ce53b18362aa18433599032e0b12847dd64/frontend/public/brand/logo-light.png">
+    <img src="https://raw.githubusercontent.com/Fair-Squares/prototype-noir/0e048ce53b18362aa18433599032e0b12847dd64/frontend/public/brand/logo-teal.png" alt="Fair Squares" width="360">
+  </picture>
 </p>
 
-### About Fair Squares
-
-Fair Squares is the operating system for transparent and equitable housing. This is not your classical invest in real estate blockchain. We want to democracitize access to investing, curating, renting and governing over real world assets. We started this based on social mission which was to lower the barrier for ownership and make affordable housing possible. We believe that with a neutrally designed coordination system we can solve a lot of the pains in the current housing situation around the world. 
-
-Fair Squares is built with an ecosystem approach, it relies on a group of different roles that make the whole network work. They don't necessarily need to cooperate as that is dealt with in the runtime, but each actor can act on their best interest, that eventually leads to affordable housing.  For topics that are discussable we have implemented different governance layers and logic that enables a housing funding, onboarding, curation, bidding/finalizing and renting out flow. 
+<h3 align="center">Affordable homes. A fairer share.</h3>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/29432367/227030574-7956f852-d626-4d33-b314-a5ded5e5f12f.png" width=84%>
+  <a href="https://fair-squares.nl">Website</a> ·
+  <a href="https://fair-squares.nl/whitepaper">Whitepaper</a> ·
+  <a href="https://proto.fair-squares.nl">Try the demo</a> ·
+  <a href="https://www.linkedin.com/company/fairsquares/">LinkedIn</a> ·
+  <a href="mailto:hello@fair-squares.nl">Contact</a>
 </p>
 
+Housing costs leave too many people with too little to live on. Fair Squares is developing a community-owned fund that helps finance affordable homes, shares decisions among its members and keeps returns capped.
 
+## How it works
 
-### Governance
-Our governance system using the substrate democracy and collective pallets that sets apart difference layers of governance that impact different stake holders in the housing operating system. The aim is to give the token holders most of the power to give them access by voting with their earned tokens over time. See the image below that show how we have organized our governing layers.
+1. **Pool capital.** Verified members put money into one shared fund. Their shares are a stake in the fund, not ownership of a particular home.
+2. **Cap the return.** We aim for rents at least 20% below market and an annual rental return capped at around 3%.
+3. **Govern together.** A housing council reviews each proposal before members vote on which homes to fund.
 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/29432367/227028665-a249d35e-2740-447d-a1c2-4e9beed8a2e8.png" width=34%>
-</p>
+The rent and return figures are design targets, not delivered results or guaranteed returns.
 
+## Where we are
 
-### Other reading material
+We have a working prototype that runs on demo funds. It is not audited and not ready for real money. The next step is a local pilot, shaped with residents, housing providers and municipalities.
 
-You learn more about Fair Squares on the following pages:
+The model does not depend on a particular technology. The prototype is one way to build it, and the platform for a pilot is still an open choice.
 
-- [Lightpaper](https://docs.fair-squares.nl/docs/learn/lightpaper)
-- [Technical Design documentation](https://docs.fair-squares.nl/docs/learn/design)
+## Code
 
+[**prototype-noir**](https://github.com/Fair-Squares/prototype-noir) is the current prototype: a shared fund, private voting and rental income. It is MIT licensed.
 
-### Questions & Contract
+[fair-squares](https://github.com/Fair-Squares/fair-squares), [Fair-Squares-V2.0](https://github.com/Fair-Squares/Fair-Squares-V2.0), [fs-dapp](https://github.com/Fair-Squares/fs-dapp) and [fs-docs](https://github.com/Fair-Squares/fs-docs) are earlier versions and no longer reflect the current model.
 
-If you have any further questions or want to get in touch you can find in [Discord](https://discord.com/invite/5u3dxE49V5) or just send us an [email](mailto:hello@fair-squares.nl)
+## Get involved
+
+Are you a resident, housing provider or municipality interested in a local pilot, or would you like to contribute? Write to [hello@fair-squares.nl](mailto:hello@fair-squares.nl).
