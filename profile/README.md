@@ -35,7 +35,7 @@ The model does not depend on a particular technology. The prototype is one way t
 
 [**prototype-noir**](https://github.com/Fair-Squares/prototype-noir) is the current prototype: a shared fund, private voting and rental income. It is MIT licensed.
 
-[fair-squares](https://github.com/Fair-Squares/fair-squares), [Fair-Squares-V2.0](https://github.com/Fair-Squares/Fair-Squares-V2.0), [fs-dapp](https://github.com/Fair-Squares/fs-dapp) and [fs-docs](https://github.com/Fair-Squares/fs-docs) are earlier versions and no longer reflect the current model.
+[fair-squares](https://github.com/Fair-Squares/fair-squares), [Fair-Squares-V2.0](https://github.com/Fair-Squares/Fair-Squares-V2.0) and [fs-dapp](https://github.com/Fair-Squares/fs-dapp) are archived earlier versions and no longer reflect the current model.
 
 ## Get involved
 
